@@ -2,7 +2,7 @@
 
  <!-- Dashbord skrinshoti manzili -->
 <img width="1911" height="972" alt="Screenshot 2026-08-13 005337" src="https://github.com/user-attachments/assets/aa512ab2-42ad-4d7a-b779-4ac4efc5e8ce" />
-## 📌 Loyiha haqida (Overview)
+ 📌 Loyiha haqida (Overview)
 Ushbu loyihaning asosiy maqsadi bank ko'rsatkichlari, kreditlar dinamikasi va mijozlar segmentatsiyasini tahlil qilish hamda rahbariyat uchun tezkor qarorlar qabul qilishga yordam beradigan interaktiv Excel dashbordini yaratishdan iborat.
 
 ---
